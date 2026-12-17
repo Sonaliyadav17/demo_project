@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Temporal-Semantics</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body><div class="shell">
+  <aside class="sidebar"><div class="brand-mark">T<span>S</span></div><div class="brand-name">Temporal<span>-Semantics</span></div><div class="side-caption">RESEARCH WORKSPACE</div><nav><a class="nav-item" href="/">▦ &nbsp; Analysis dashboard</a><a class="nav-item active" href="/about">ⓘ &nbsp; About framework</a></nav><div class="sidebar-bottom"><div class="status-dot"></div><div><b>Prototype mode</b><small>Local research demo</small></div></div></aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">PROJECT DOCUMENTATION</div><h1>About the framework</h1></div><a class="back-link" href="/">← Dashboard</a></header>
+    <section class="intro"><div><div class="tag">PROJECT OVERVIEW</div><h2>From research concept<br>to <em>simple prototype</em></h2><p>This project explores a simplified text-classification workflow inspired by era-aware social-media language analysis.</p></div><div class="intro-icon">✳</div></section>
+    <div class="panel about-panel">
+      <h3>What this implementation does</h3>
+      <p>The application accepts a text sample, applies basic text cleaning, converts words into TF-IDF features and uses Logistic Regression to produce an experimental text category.</p>
+      <h3>How it differs from the reference research</h3>
+      <ul><li>MPNet embeddings are replaced with TF-IDF.</li><li>Temporal emotion graphs are not implemented.</li><li>The context-gating layer is not implemented.</li><li>Logistic Regression replaces the original advanced classifier.</li><li>The era selector is metadata only in this prototype.</li></ul>
+      <h3>Research integrity</h3>
+      <p>The included dataset contains synthetic examples and exists only to test the software. It cannot support claims about real-world performance. A properly licensed, labelled dataset and a documented evaluation are required before reporting research findings.</p>
+      <div class="notice"><b>Safety statement</b><span>This is not a diagnostic tool, clinical assessment, crisis detector or substitute for professional support. It must not be used to make decisions about a real person's safety.</span></div>
+    </div>
+    <footer>Temporal-Semantics · Simplified academic prototype <span>Research use only</span></footer>
+  </main>
+</div></body></html>
