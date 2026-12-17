@@ -1,4 +1,4 @@
-# Temporal-Semantics: Simplified Major Project
+# Temporal-Semantics: Simplified Project
 
 A beginner-friendly Flask + machine-learning demonstration inspired by the broad research theme of era-aware social-media text analysis.
 
