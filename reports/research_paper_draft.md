@@ -43,8 +43,3 @@ This prototype is not a diagnostic system, clinical assessment, crisis detector 
 
 ## 9. Conclusion
 The project demonstrates a small end-to-end text-classification application with a research-inspired interface. It provides a foundation for learning preprocessing, feature extraction, classification and web integration. Its synthetic data and simplified architecture mean that it should be treated only as an academic software prototype until evaluated on an appropriate research dataset.
-
-## References
-[1] Add the complete bibliographic details of the supplied reference paper here.  
-[2] Add the Scikit-learn documentation citation for TF-IDF and Logistic Regression.  
-[3] Add the verified dataset citation and licence after dataset selection.
